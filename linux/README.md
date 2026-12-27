@@ -81,6 +81,15 @@ See [AWS guide](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/recognize-ex
 The thing in brackets is the mode that is enabled. If `deep` isn't present, the kernel doesn't support deep sleep.
 
 
+### apt
+
+    apt purge '~c'  # purge 'rc' dingleberries
+
+There are a bunch of handy patterns to use, check em out:
+
+  https://manpages.ubuntu.com/manpages/focal/en/man7/apt-patterns.7.html
+
+
 ### Miscelanea
 
     sudo dmidecode -s system-serial-number  # print the serial number (works on my ThinkPad, not sure how universal this is)
